@@ -15,3 +15,7 @@ The task structure (`id`, `completed`) comes from the API. The titles and the co
 ## How to run
 
 Open the folder in VS Code and use Live Server (ES modules do not work on file://).
+
+## Live demo
+
+https://mubassirmahbub.github.io/To-Do-List/
